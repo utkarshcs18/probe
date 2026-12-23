@@ -1,0 +1,50 @@
+<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="orbitOuter" x1="10" y1="50" x2="52" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBCFE8" />
+      <stop offset="50%" stop-color="#F472B6" />
+      <stop offset="100%" stop-color="#DB2777" />
+    </linearGradient>
+    <linearGradient id="orbitInner" x1="14" y1="18" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#BE185D" />
+      <stop offset="55%" stop-color="#EC4899" />
+      <stop offset="100%" stop-color="#F9A8D4" />
+    </linearGradient>
+    <radialGradient id="orbGlow" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FBCFE8" />
+      <stop offset="45%" stop-color="#EC4899" />
+      <stop offset="100%" stop-color="#9D174D" />
+    </radialGradient>
+    <linearGradient id="centerStar" x1="24" y1="24" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F472B6" />
+      <stop offset="100%" stop-color="#9D174D" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#FFFBFD" />
+  <ellipse
+    cx="31"
+    cy="34"
+    rx="22"
+    ry="12"
+    transform="rotate(-28 31 34)"
+    stroke="url(#orbitOuter)"
+    stroke-width="5.5"
+    fill="none"
+  />
+  <ellipse
+    cx="31"
+    cy="34"
+    rx="16"
+    ry="8.5"
+    transform="rotate(24 31 34)"
+    stroke="url(#orbitInner)"
+    stroke-width="3.5"
+    fill="none"
+    opacity="0.85"
+  />
+  <path
+    d="M31 23C31.7 28.8 34.2 31.3 40 32C34.2 32.7 31.7 35.2 31 41C30.3 35.2 27.8 32.7 22 32C27.8 31.3 30.3 28.8 31 23Z"
+    fill="url(#centerStar)"
+  />
+  <circle cx="51" cy="13" r="5.5" fill="url(#orbGlow)" />
+</svg>
