@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #faf9f6;
+  --bg-subtle: #f3f1ec;
+  --bg-card: #ffffff;
+  --border-warm: #e6e1d6;
+  --border-strong: #d5cec0;
+  --ink-primary: #1c1917;
+  --ink-secondary: #57534e;
+  --ink-muted: #8a847c;
+  --accent-primary: #1f4e46;
+  --accent-primary-hover: #173b35;
+  --accent-warm: #b45309;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif-editorial {
+  font-family: "Newsreader", "Iowan Old Style", Georgia, "Times New Roman", serif;
+}
+
+/* Editorial Markdown styling for research reports */
+.prose-report h1,
+.prose-report h2,
+.prose-report h3 {
+  font-family: "Newsreader", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  color: var(--ink-primary);
+  letter-spacing: -0.015em;
+}
+
+.prose-report h2 {
+  font-size: 1.375rem;
+  font-weight: 600;
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border-warm);
+}
+
+.prose-report h2:first-child {
+  margin-top: 0;
+}
+
+.prose-report h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.prose-report p {
+  color: var(--ink-secondary);
+  line-height: 1.75;
+  margin-bottom: 0.95rem;
+  font-size: 0.985rem;
+}
+
+.prose-report ul,
+.prose-report ol {
+  color: var(--ink-secondary);
+  margin-bottom: 1rem;
+  padding-left: 1.35rem;
+  line-height: 1.7;
+}
+
+.prose-report ul {
+  list-style-type: disc;
+}
+
+.prose-report ol {
+  list-style-type: decimal;
+}
+
+.prose-report li {
+  margin-bottom: 0.4rem;
+}
+
+.prose-report strong {
+  color: var(--ink-primary);
+  font-weight: 600;
+}
+
+.prose-report a {
+  color: var(--accent-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.prose-report a:hover {
+  color: var(--accent-primary-hover);
+}
+
+.prose-report blockquote {
+  border-left: 3px solid var(--accent-primary);
+  background-color: var(--bg-subtle);
+  padding: 0.75rem 1rem;
+  margin: 1rem 0;
+  border-radius: 0 0.5rem 0.5rem 0;
+  color: var(--ink-secondary);
+}
