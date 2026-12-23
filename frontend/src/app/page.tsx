@@ -421,9 +421,6 @@ export default function HomePage() {
             >
               <Settings className="h-4 w-4 shrink-0" />
               {sidebarOpen && <span>Settings</span>}
-              {(!hasLlmKey || requiresTavily) && (
-                <span className="ml-auto h-2 w-2 rounded-full bg-[#D97706]" />
-              )}
             </button>
 
             {sidebarOpen && activeTab === "settings" && (
