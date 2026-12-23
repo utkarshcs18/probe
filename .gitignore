@@ -1,2 +1,44 @@
+# Python
 .venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
 
+# Environment & Secrets (keep .env.example files tracked)
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env*
+!frontend/.env.example
+
+# Database & Runtime Data
+*.db
+*.db-journal
+*.db-wal
+*.sqlite
+*.sqlite3
+backend/data/
+
+# Next.js & Deployment
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
+frontend/*.tsbuildinfo
+.vercel/
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
